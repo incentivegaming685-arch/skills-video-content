@@ -1,0 +1,33 @@
+name: stills_to_short_video
+title: Stills to short video
+description: Turn a multi-part short script into a finished vertical MP4 from generated stills, voiceover, music and captions when video generation is blocked or stills are the chosen route, matching the exact motion treatment the user asked for.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - call_01a269860f8e70ae9d1619d4a36941bf
+  - call_01a269861a02738987a1868917c5697f
+  - call_01a2698616f47010b73b416e0e856fb7
+  - call_01a2698613aa7345ba56574abf2750e2
+  - call_01a269861d38758dbd74a34523f25a0f
+  - call_01a2698620477130a93cfafd86c0171c
+  - e531f6b7-712d-4afb-86b1-de8f2776be9a
+  - ef192354-82a1-46cf-8475-a82dce45f926
+  - 95ba3048-d4e4-44ad-93fa-2e83cc2f5c8b
+  - cf4bca9b-abe2-4ffb-b4d5-048821ca92c8
+  - e39ed371-6adf-4819-8eee-6bf26a202861
+  - eb331b41-32f0-4169-846c-cda380b6e913
+  - 5c5d2597-acb2-4f1e-ae00-19f7007c60ab
+  - 5b02c576-dc14-4439-a3f6-c2e97c5343d7
+  - rumble-bank-production
+  measurement:
+    proxy_metric_id: blocked_video_generation_recovery
+    success_criterion: The next multi-part short whose video generation is blocked still ends as a delivered finished MP4 assembled from stills, with no repeated same-route generation attempts after an availability failure, no promise of true animation before the first generated part succeeds or against a known lasting restriction, and no stop at a script-only package. When the user asks for still picture or no movement, the first delivered rebuild is frozen with hard cuts and no zoom, pan or crossfade, proven by a within-scene frame comparison. Voiceover clips are written to an absolute project path and confirmed there before measuring or mixing.
+    window_days: 30
+  needs_review: false
+  rationale: Six video generation calls for a six-part Christmas short all failed with region unavailability, after earlier shorts had generated fine, so past success did not prove current availability. The recovery that worked was generating one still per part in batches of four then two, then assembling the six stills locally into a 62 second 1080x1920 MP4 with per-part voiceover, low music, burned captions, slow alternating zoom and crossfades. No shipped or learned skill covered that fallback, and stopping at the script package or at loose images left the requested video unfinished. A later episode then went through animated, slow zoom and realistic variants after the user asked for the first episode picture format, because slow zoom was treated as still picture. The version he accepted removed all picture motion, held each picture frozen with hard cuts, and proved stillness by comparing frames inside one scene. The next ten episodes in that frozen format were completed and accepted for scheduling. A later finished stills episode was then asked for in true 3D animation and was promised as a real animated remake before any generation call. The first clip test returned a lasting region restriction stating not to request video again by retry, scheduled retry or another tool, so no animated version was made and the promise had to be walked back with alternatives. The skill sequenced the first part but did not stop the promise coming first, and its alternatives still advised retrying on a later request without excluding a lasting do not request again restriction. Two later bank production runs then wrote their TTS clips through a relative path that resolved to the workspace root instead of the video folder, failing the follow-up duration check on an empty folder both times before the files were moved and the builds completed.
+  review_after: 2027-01-14T03:51:00+00:00
+  reviewed_at: 2026-12-15T03:51:00+00:00
+  run_id: skill_improvement_2026-12-15

@@ -1,0 +1,39 @@
+name: restart_proof_long_renders
+title: Restart proof long renders
+description: Use before starting any long local final render, including a blocky, cartoon or 3D explainer render, so it resumes promptly after machine restarts and replacements and the user hears only the finished file or a real failure.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 01a2614f
+  - 9ebebd83
+  - afc6e68e
+  - 0823470e
+  - 63aef589
+  - b81e8aab
+  - bf13389c-8cce-4abe-a4ce-d52f0793f989
+  - ce0ade94-3e8d-477c-8928-01d606bdd262
+  - 8a69138a-2319-4a82-85e9-6f259bcbf8a5
+  - ~/workspace/custom-skills/cartoon-audio-short/SKILL.md
+  - kings-bodyguard-render-check
+  - kings-chef-render-check
+  - 354db0c9-b719-456f-b935-c37364ce4072
+  - kings-knight-render-check
+  - 0246d353-01cd-4d2f-8833-e783012e88d0
+  - kings-driver-render-check
+  - 75722a71-15a9-4119-b180-605cc012ee27
+  - 84c08d81-030c-499e-83c3-017a54c04903
+  - b62ab775-9810-40ea-8f90-80c17a42a1ea
+  - f4605faa-155b-4e7d-a6a6-ff8f594e1f20
+  - d0611d1a-7508-4da8-9eac-f6b10f8bf176
+  measurement:
+    proxy_metric_id: long_render_manual_resume_count
+    success_criterion: The next long local render, in any format, applies this skill before its render script and check are written, audits copied script and unit constants against the current project, and is verified running under an active service wanted by the guest default target before it is reported started or called restart proof. Its quiet check runs about every 5 to 10 minutes until recovery after a machine replacement is observed without a check restoring the service, its body names the unit with exact absent safe probes and records segment count and stopped or missing state across checks, and any mid render mechanism change rewrites that body in the same check. It completes or fails honestly with zero background relaunches as the primary resume route, zero expected absence probe failures and zero unsolicited progress messages. Two consecutive checks finding it stopped, a check finding the service missing on a 30 minute interval, or the same segment unfinished at two consecutive checks without a monitored restore or a subdivision of the remaining range, count as failure. Any time estimate given mid render comes from the observed validated segments per hour in the state file, not the nominal segment time. When the check carries a pre-approved release, its state file tracks each destination separately from attempt started to confirmed, an unknown outcome is looked up in that destination content list before any re-upload, and a release blocked on a user only sign-in approval is asked about once and retried on a backed off schedule instead of a fresh bundled scheduling attempt on every render check tick.
+    window_days: 30
+  needs_review: false
+  rationale: The Eiffel Tower cartoon render stopped about ten times in under a day from missing Playwright, browser crashes and VM restarts, each time needing manual resume and slipping estimates, while progress updates became noise. The existing unmanaged cartoon_audio_short skill only says to run in background with a monitor and RESUME=1, and asks for a voiceover upload, which the user corrected. The late fix that worked was a systemd auto resume service with canonical unit, script and mode in the project, a quiet check that restores the service instead of competing, measured resolution tradeoffs, and quiet communication until the final MP4. This skill generalizes that proven fix from the start of the next long render. It does not update the unmanaged cartoon skill, which this loop may not replace. A later blocky sequel render repeated the failure in a new shape. It was segmented with a 30 minute quiet check relaunching the script in the background and no service, every check found it stopped, several checks found no new segment, and the segment size was halved mid render from 120 to 60 frames, so a render whose segment takes minutes was still only about half done after a night. The skill boundary also named only cartoon shorts, so it was not applied as the execution layer for the blocky format. Quiet check probes for the absent final file also failed repeatedly as bare listing or search commands. The next blocky render after that strengthening still repeated the pattern. It was started in small segments under a 30 minute quiet check and called restart proof with no service, although an earlier project in the same studio had a proven unit, and nearly every check found it stopped, relaunched it once and gained about one segment, so 39 segments took about nine hours. Each check worker followed the copied check body, which encoded the relaunch and a bare listing probe, and no state carried across checks, so the two consecutive stopped escalation never triggered because each check saw a successful relaunch and a new segment. The next blocky render repeated it again despite the strengthened gate. It was reported started as self resuming in 42 segments with no service and a copied 30 minute check body prescribing a background relaunch, the first two checks found it stopped at the same segment with no progress, and only the third check installed a service, which also caught a copied mux duration from the previous shorter video that would have truncated this one. That unit was wanted by a target the guest does not reach, the check body was never rewritten to the service mechanism, and nearly every later 30 minute check found the service missing after a machine replacement and restored it for only a few segments, so 42 segments took about twelve hours and expected absence probes kept failing. The next blocky render finally followed the start gate, with an active service wanted by the default target, a 10 minute check carrying absent safe probes and state, and its mid render release instruction rewritten into the check body. It still crawled, because the service was missing at nearly every check and 60 frame segments that took about two to three minutes while watched kept dying unfinished between checks, one segment through six attempts, so 30 of 37 segments took over seven hours against a two to four hour estimate derived from nominal segment time. Checks that stayed and monitored in run repeatedly saw the stuck segment validate within minutes. The check body said only restore and report nothing, so the stall escalation in this skill never reached the check workers, and the first check also failed a probe on the state file that did not exist yet. That render then finished under a monitored restore, but its pre-approved scheduled release repeated a new failure shape. The check body said schedule on both platforms with no per destination release state, so when scheduling stopped at a Google sign-in approval, three successive checks each started another bundled duplicate check and scheduling browser task that timed out at the same sign-in, queueing hours of failed runs. The first attempt had in fact already scheduled one platform, which no state line recorded, and the bundled task could not even confirm that platform while blocked on the other platform sign-in. Only a later check that looked each platform up separately found the existing scheduled post, scheduled the missing one and cleaned up.
+  review_after: 2027-01-10T13:44:59.930613+00:00
+  reviewed_at: 2026-12-11T13:44:59.930613+00:00
+  run_id: sirun_9858e53e2af2475daf8ec58232c8ed83

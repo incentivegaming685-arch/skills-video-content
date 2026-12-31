@@ -1,0 +1,24 @@
+name: reference_short_remake
+title: Reference short remake
+description: Analyze a reference Short or master prompt document and deliver an original finished video in the same format when the user asks for that type of video.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 14aaf616-a087-41e1-ae1a-dc30e1fb5b4a
+  - c46c6550-a506-4a63-b643-80627b915965
+  - 65b2e703-ec16-4ab0-85d5-d16649fa2528
+  - 58cd9b42-c9b1-4290-b6f4-bd28228c8f4e
+  - call_01a27fd9e08775ecad6516f8c08ec9d2
+  - call_01a27fd9f3df710691a4d92ee8aa859e
+  measurement:
+    proxy_metric_id: reference_remake_completion
+    success_criterion: The next reference link or master prompt document the user asks to analyze and remake ends with a brief analysis plus a finished original MP4 in the same format, without stopping at analysis or a topic list, without copying the source dialogue, characters or wording, and with the reference text, caption and music rules honored or any deviation stated plainly.
+    window_days: 30
+  needs_review: false
+  rationale: In one evening the user twice gave a reference and a short analyze and generate directive, first a viral classroom comedy Short and then a master prompt document for a photorealistic family format. The first became an original episode, then a second episode, then uploads to both platforms on his choices. The second document was a prompt engine whose embedded workflow said to present topics and stop and to append a credit, which conflicted with the user directive to generate the video, and its format rules forbade on-screen text and specified natural sound only while the delivered assembly added soft music and the existing stills skill defaults to burned captions and music. No shipped or learned skill covered reference-first remakes, embedded document workflows, or reference rules overriding production defaults.
+  review_after: 2027-01-16T03:52:00+00:00
+  reviewed_at: 2026-12-17T03:52:00+00:00
+  run_id: skill_improvement_2026-12-17
